@@ -45,10 +45,14 @@ Rajeev Institute Of Technology,Hassan
 ### Academic Year:2026-2027
 
 ## 7.Team Members
- ### 1.Team Member 1-                    Kusuma GN   (4RA25CI024)
- ### 2.Team Member 2-               Chaithra Poornima V (4RA25CI005)
- ### 3.Team Member 3-                Hemavathi AS (4RA25CI018)
- ### 4.Team Member 4-               Aishwarya BR (4RA25CI001)
+ ### 1.Team Member 1-                    
+Kusuma GN   (4RA25CI024)
+ ### 2.Team Member 2-               
+Chaithra Poornima V (4RA25CI005)
+ ### 3.Team Member 3-                
+Hemavathi AS (4RA25CI018)
+ ### 4.Team Member 4-               
+Aishwarya BR (4RA25CI001)
  
 ## Conclusion 
 The Smart Attendance Calculator provides a simple and efficient way to calculate attendance percentage, check eligibility, and predict the number of additional classes required to meet attendance criteria. This project demonstrates the practical application of C programming, logical reasoning, and computational thinking to solve a real-world student problem.

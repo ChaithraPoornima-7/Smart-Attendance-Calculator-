@@ -32,17 +32,24 @@ Identifying the relationship between attended classes, total classes, and attend
 Focusing on essential information such as total classes, attended classes, and attendance requirements while ignoring unnecessary details.
 ### 4.Algorithmic Thinking
 Developing a step-by-step algorithm using mathematical calculations, conditional statements, and loops to solve the problem.
+
 ## 7.Team Information 
-### Project Title:Smart Attendance Calculator with Attendance Shortage Predictor
-### Project Type: Software Based Application 
-### Department: Computer Science And Engineering (Artificial Intelligence And Machine Learning)
-### College: Rajeev Institute Of Technology,Hassan
+### Project Title:
+Smart Attendance Calculator with Attendance Shortage Predictor
+### Project Type: 
+Software Based Application 
+### Department: 
+Computer Science And Engineering (Artificial Intelligence And Machine Learning)
+### College: 
+Rajeev Institute Of Technology,Hassan
 ### Academic Year:2026-2027
+
 ## 7.Team Members
- 1.Team Member 1-Kusuma GN (4RA25CI024)
- 2.Team Member 2-Chaithra Poornima V (4RA25CI005)
- 3.Team Member 3-Hemavathi AS(4RA25CI018)
- 4.Team Member 4-Aishwarya BR(4RA25CI001)
+ ### 1.Team Member 1-                    Kusuma GN   (4RA25CI024)
+ ### 2.Team Member 2-               Chaithra Poornima V (4RA25CI005)
+ ### 3.Team Member 3-                Hemavathi AS (4RA25CI018)
+ ### 4.Team Member 4-               Aishwarya BR (4RA25CI001)
+ 
 ## Conclusion 
 The Smart Attendance Calculator provides a simple and efficient way to calculate attendance percentage, check eligibility, and predict the number of additional classes required to meet attendance criteria. This project demonstrates the practical application of C programming, logical reasoning, and computational thinking to solve a real-world student problem.
  
